@@ -1,0 +1,21 @@
+# ============================================================================
+# 变量示例文件（terraform.tfvars.example）
+# 复制为 terraform.tfvars 后按需修改；切勿将真实凭据写入本文件（C8）
+# 凭据通过环境变量注入：
+#   export HW_ACCESS_KEY="<AK>"
+#   export HW_SECRET_KEY="<SK>"
+# ============================================================================
+
+region           = "cn-north-4"
+project_name     = "react-cors-spa"
+
+# OBS 桶名须全局唯一，请替换为您的唯一命名
+spa_bucket_name  = "react-cors-spa-assets"
+logs_bucket_name = "react-cors-spa-logs"
+
+# CDN 加速域名须为您已备案的域名（国际加速可免备案）
+spa_cdn_domain   = "spa.example.com"
+api_cdn_domain   = "api.example.com"
+
+# 是否创建 CDN 加速域名（生产推荐；需自备域名并配置 CNAME）
+enable_cdn       = true
